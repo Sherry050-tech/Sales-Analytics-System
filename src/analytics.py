@@ -33,9 +33,7 @@ class SalesAnalytics:
                 self._df["Order Date"], errors="coerce"
             )
 
-    # ========================================================================
-    #  Module 3 -- Exploratory Data Analysis
-    # ========================================================================
+    # Module 3 -- Exploratory Data Analysis
 
     def total_revenue(self) -> float:
         """Calculate total revenue (sum of Sales)."""
@@ -153,9 +151,7 @@ class SalesAnalytics:
             return 0.0
         return (self.total_profit() / total_sales) * 100
 
-    # ========================================================================
-    #  Module 4 -- NumPy Statistics
-    # ========================================================================
+    # Module 4 -- NumPy Statistics
 
     def calculate_statistics(self) -> dict[str, dict[str, Any]]:
         """
@@ -196,9 +192,7 @@ class SalesAnalytics:
             "Correlation (Sales-Profit)": correlation,
         }
 
-    # ========================================================================
-    #  Display Methods -- Pretty-print to console
-    # ========================================================================
+    # Display Methods -- Pretty-print to console
 
     def display_summary(self) -> None:
         """Display the full EDA summary to console."""

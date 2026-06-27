@@ -58,9 +58,7 @@ class SalesForecaster:
         """Whether the model has been trained."""
         return self._is_trained
 
-    # ========================================================================
-    #  Feature Engineering
-    # ========================================================================
+    # Feature Engineering
 
     def _engineer_features(self) -> pd.DataFrame:
         """
@@ -96,9 +94,7 @@ class SalesForecaster:
 
         return df
 
-    # ========================================================================
-    #  Training Pipeline
-    # ========================================================================
+    # Training Pipeline
 
     def train(self, test_size: float = 0.2, random_state: int = 42) -> dict:
         """
@@ -211,9 +207,7 @@ class SalesForecaster:
         print(f"  RMSE:     {currency(metrics['RMSE'])}")
         print(f"  R2 Score: {metrics['R2']:.4f}")
 
-    # ========================================================================
-    #  Model Persistence
-    # ========================================================================
+    # Model Persistence
 
     def _save_model(self) -> None:
         """Save the best model and metadata to disk."""
@@ -253,9 +247,7 @@ class SalesForecaster:
         print(f"  [OK] Loaded {self._best_model_name} model")
         return True
 
-    # ========================================================================
-    #  Prediction
-    # ========================================================================
+    # Prediction
 
     def predict(self, input_data: dict[str, any]) -> float:
         """

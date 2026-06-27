@@ -9,7 +9,7 @@ import os
 from typing import Any
 
 
-# -- Project Paths -----------------------------------------------------------
+# Project Paths
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(PROJECT_ROOT, "data")
@@ -30,7 +30,7 @@ def ensure_directories() -> None:
         os.makedirs(directory, exist_ok=True)
 
 
-# -- Formatting Helpers ------------------------------------------------------
+# Formatting Helpers
 
 def currency(value: float) -> str:
     """Format a numeric value as USD currency."""
@@ -59,7 +59,7 @@ def sub_header(title: str, char: str = "-", length: int = 50) -> str:
     return f"\n{sep}\n  {title}\n{sep}"
 
 
-# -- Table Printing ----------------------------------------------------------
+# Table Printing
 
 def print_table(headers: list[str], rows: list[list[Any]],
                 max_col_width: int = 30) -> None:
@@ -98,7 +98,7 @@ def print_table(headers: list[str], rows: list[list[Any]],
         print(fmt.format(*truncated))
 
 
-# -- Input Validation --------------------------------------------------------
+# Input Validation
 
 def get_input(prompt: str, required: bool = True) -> str:
     """Get string input from user with optional requirement."""

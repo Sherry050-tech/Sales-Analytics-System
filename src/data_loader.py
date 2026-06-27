@@ -100,7 +100,7 @@ class DataLoader:
             raise RuntimeError("Dataset not loaded. Call load_and_clean() first.")
         return self._df
 
-    # -- Public Interface ----------------------------------------------------
+    # Public Interface
 
     def load_and_clean(self) -> pd.DataFrame:
         """
@@ -130,7 +130,7 @@ class DataLoader:
         print(f"  [OK] Dataset ready: {len(self._df):,} rows x {len(self._df.columns)} columns")
         return self._df
 
-    # -- Column Synthesis ----------------------------------------------------
+    # Column Synthesis
 
     def _synthesize_columns(self) -> None:
         """Generate missing columns deterministically."""
@@ -223,7 +223,7 @@ class DataLoader:
         subcat_idx = self._df.columns.get_loc("Sub-Category")
         self._df.insert(subcat_idx + 1, "Product Name", product_name_list)
 
-    # -- Data Cleaning -------------------------------------------------------
+    # Data Cleaning
 
     def _clean_data(self) -> None:
         """Perform comprehensive data cleaning."""

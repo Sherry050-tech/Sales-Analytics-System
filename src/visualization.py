@@ -100,9 +100,7 @@ class SalesVisualizer:
         else:
             ax.xaxis.set_major_formatter(formatter)
 
-    # ========================================================================
-    #  Chart Generation Methods
-    # ========================================================================
+    # Chart Generation Methods
 
     def monthly_sales_line(self) -> str:
         """Generate a monthly sales trend line chart."""
@@ -380,9 +378,7 @@ class SalesVisualizer:
         print(f"    [OK] Category Pie Chart -> {path}")
         return path
 
-    # ========================================================================
-    #  Convenience Method
-    # ========================================================================
+    # Convenience Method
 
     def generate_all_charts(self) -> list[str]:
         """Generate all charts and return list of saved file paths."""

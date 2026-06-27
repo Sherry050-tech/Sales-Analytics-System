@@ -62,9 +62,7 @@ class SalesSystem:
             return False
         return True
 
-    # ========================================================================
-    #  Menu Display
-    # ========================================================================
+    # Menu Display
 
     def _show_menu(self) -> None:
         """Display the main menu."""
@@ -91,9 +89,7 @@ class SalesSystem:
             print(f"  {num:>2}. {label}")
         print(separator("-", 40))
 
-    # ========================================================================
-    #  Option 1 -- Load Dataset
-    # ========================================================================
+    # Option 1 -- Load Dataset
 
     def _load_dataset(self) -> None:
         """Load and clean the Superstore dataset."""
@@ -109,9 +105,7 @@ class SalesSystem:
         except Exception as e:
             print(f"\n  [X] Failed to load dataset: {e}")
 
-    # ========================================================================
-    #  Option 2 -- Import into SQL
-    # ========================================================================
+    # Option 2 -- Import into SQL
 
     def _import_to_sql(self) -> None:
         """Import the loaded dataset into SQLite."""
@@ -127,9 +121,7 @@ class SalesSystem:
         except Exception as e:
             print(f"\n  [X] Import failed: {e}")
 
-    # ========================================================================
-    #  Option 3 -- View Orders
-    # ========================================================================
+    # Option 3 -- View Orders
 
     def _view_orders(self) -> None:
         """View orders with pagination and search."""
@@ -196,9 +188,7 @@ class SalesSystem:
             ])
         print_table(headers, rows)
 
-    # ========================================================================
-    #  Option 4 -- Add Order
-    # ========================================================================
+    # Option 4 -- Add Order
 
     def _add_order(self) -> None:
         """Add a new order interactively."""
@@ -238,9 +228,7 @@ class SalesSystem:
         except Exception as e:
             print(f"\n  [X] Failed to add order: {e}")
 
-    # ========================================================================
-    #  Option 5 -- Update Order
-    # ========================================================================
+    # Option 5 -- Update Order
 
     def _update_order(self) -> None:
         """Update an existing order."""
@@ -288,9 +276,7 @@ class SalesSystem:
         else:
             print("\n  No changes made.")
 
-    # ========================================================================
-    #  Option 6 -- Delete Order
-    # ========================================================================
+    # Option 6 -- Delete Order
 
     def _delete_order(self) -> None:
         """Delete an order by Row ID."""
@@ -316,9 +302,7 @@ class SalesSystem:
         else:
             print("\n  Cancelled.")
 
-    # ========================================================================
-    #  Option 7 -- Data Analytics (Modules 3 + 4)
-    # ========================================================================
+    # Option 7 -- Data Analytics (Modules 3 + 4)
 
     def _data_analytics(self) -> None:
         """Run EDA and statistical analysis."""
@@ -346,9 +330,7 @@ class SalesSystem:
         else:
             print("  [!] Invalid choice.")
 
-    # ========================================================================
-    #  Option 8 -- SQL Reports (Module 5)
-    # ========================================================================
+    # Option 8 -- SQL Reports (Module 5)
 
     def _sql_reports(self) -> None:
         """Display SQL-based analytics reports."""
@@ -459,9 +441,7 @@ class SalesSystem:
               currency(r["total_sales"])] for r in rows],
         )
 
-    # ========================================================================
-    #  Option 9 -- Generate Charts (Module 6)
-    # ========================================================================
+    # Option 9 -- Generate Charts (Module 6)
 
     def _generate_charts(self) -> None:
         """Generate all visualizations."""
@@ -475,9 +455,7 @@ class SalesSystem:
         except Exception as e:
             print(f"\n  [X] Chart generation failed: {e}")
 
-    # ========================================================================
-    #  Option 10 -- Train Model (Module 7)
-    # ========================================================================
+    # Option 10 -- Train Model (Module 7)
 
     def _train_model(self) -> None:
         """Train the forecasting model."""
@@ -490,9 +468,7 @@ class SalesSystem:
         except Exception as e:
             print(f"\n  [X] Training failed: {e}")
 
-    # ========================================================================
-    #  Option 11 -- Predict Sales (Module 7)
-    # ========================================================================
+    # Option 11 -- Predict Sales (Module 7)
 
     def _predict_sales(self) -> None:
         """Interactive sales prediction."""
@@ -539,9 +515,7 @@ class SalesSystem:
         except Exception as e:
             print(f"\n  [X] Prediction failed: {e}")
 
-    # ========================================================================
-    #  Option 12 -- Export Reports (Module 8)
-    # ========================================================================
+    # Option 12 -- Export Reports (Module 8)
 
     def _export_reports(self) -> None:
         """Generate and export comprehensive sales reports."""
@@ -624,9 +598,7 @@ class SalesSystem:
         except Exception as e:
             print(f"\n  [X] Report generation failed: {e}")
 
-    # ========================================================================
-    #  Main Loop
-    # ========================================================================
+    # Main Loop
 
     def run(self) -> None:
         """Start the interactive console menu."""

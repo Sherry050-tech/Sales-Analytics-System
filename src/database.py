@@ -75,7 +75,7 @@ class DatabaseManager:
         finally:
             conn.close()
 
-    # -- Table Management ----------------------------------------------------
+    # Table Management
 
     def create_tables(self) -> None:
         """Create the orders table if it doesn't exist."""
@@ -124,7 +124,7 @@ class DatabaseManager:
         print(f"  [OK] Imported {row_count:,} rows into database")
         return row_count
 
-    # -- CRUD Operations -----------------------------------------------------
+    # CRUD Operations
 
     def add_order(self, order_data: dict[str, Any]) -> int:
         """
@@ -237,7 +237,7 @@ class DatabaseManager:
             result = conn.execute("SELECT COUNT(*) FROM orders").fetchone()
             return result[0]
 
-    # -- SQL Analytics (Module 5) --------------------------------------------
+    # SQL Analytics (Module 5)
 
     def execute_query(self, sql: str, params: tuple = ()) -> list[dict]:
         """
